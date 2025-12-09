@@ -8,12 +8,15 @@
 
 ## 📚 Knowledge Stack
 
+- Operations Research
+- Optimization
+- Modeling and Simulations
 - Data Analysis and Visualization
 - Machine and Deep Learning
 - Statistical Learning
 - Time Series Data
 - Databases
-- Computer Vision and NLP
+
 
 
 <!-- ## 💻 Tech Stack -->
