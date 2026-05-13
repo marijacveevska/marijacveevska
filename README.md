@@ -17,6 +17,8 @@
 - Time Series Data
 - Databases
 
+![Marija's stats](https://github-readme-stats.vercel.app/api?username=marijacveevska&show_icons=true&theme=dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marijacveevska&theme=dark)
 
 
 <!-- ## 💻 Tech Stack -->
