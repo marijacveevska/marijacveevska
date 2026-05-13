@@ -1,5 +1,9 @@
 # 👋 Hi, I'm Marija!
-👩🏻‍💻 Creative Individual with Analytical Mindset. <br/>
+
+🌍 Based in Amsterdam
+👩🏻‍💻 Operations Research · Optimization · Modelling · Data Science × Energy Systems
+
+
 <!-- 👩🏻‍🎓 Masters Graduate in Data Science at the [Università degli Studi di Padova](https://www.unipd.it/en/international-ranking), Italy (Top 1% Universities in the World) <br/>
 🎨 Combining Analytical depth with Creative presentation <br/>
 🌷 Did my Thesis Project with a [Fortune 500 company](https://fortune.com/ranking/global500/) !<br/>
@@ -8,17 +12,13 @@
 
 ## 📚 Knowledge Stack
 
-- Operations Research
-- Optimization
-- Modeling and Simulations
-- Data Analysis and Visualization
-- Machine and Deep Learning
+- Energy Systems Modelling & Optimization
+- Financial Modelling & Simulations
+- Data Analysis & Visualization
+- Machine & Deep Learning
+- Time Series Analysis
 - Statistical Learning
-- Time Series Data
-- Databases
-
-![Marija's stats](https://github-readme-stats.vercel.app/api?username=marijacveevska&show_icons=true&theme=dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marijacveevska&theme=dark)
+- Natural Language Processing
 
 
 <!-- ## 💻 Tech Stack -->
