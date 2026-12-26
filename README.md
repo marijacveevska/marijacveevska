@@ -1,5 +1,3 @@
-# 👋 Hi, I'm Marija!
-
 🌍 Based in Amsterdam <br/>
 👩🏻‍💻 Data Science × Energy Systems · Data Engineering · Operations Research · Optimization <br/>
 
