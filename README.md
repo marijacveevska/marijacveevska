@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Marija!
 
 🌍 Based in Amsterdam <br/>
-👩🏻‍💻 Data Science × Energy Systems · Operations Research · Modelling · Optimization <br/>
+👩🏻‍💻 Data Science × Energy Systems · Data Engineering · Operations Research · Optimization <br/>
 
 <!-- 👩🏻‍🎓 Masters Graduate in Data Science at the [Università degli Studi di Padova](https://www.unipd.it/en/international-ranking), Italy (Top 1% Universities in the World) <br/>
 🎨 Combining Analytical depth with Creative presentation <br/>
