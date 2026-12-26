@@ -11,9 +11,9 @@
 
 ## 📚 Knowledge Stack
 
+- Data Engineering & Analysis
 - Energy Systems Modelling & Optimization
-- Financial Modelling & Simulations
-- Data Analysis & Visualization
+- Financial Modelling & Simulation
 - Machine & Deep Learning
 - Time Series Analysis
 - Statistical Learning
